@@ -22,18 +22,6 @@
 <br/>
 
 <!-- NAV BAR -->
-<b>
-<a href="#-about">About</a> &nbsp;·&nbsp;
-<a href="#-skills">Skills</a> &nbsp;·&nbsp;
-<a href="#-featured-research">Research</a> &nbsp;·&nbsp;
-<a href="#-projects">Projects</a> &nbsp;·&nbsp;
-<a href="#-education">Education</a> &nbsp;·&nbsp;
-<a href="#-contact">Contact</a>
-</b>
-
-</div>
-
-<br/>
 
 <!-- ============================== AT A GLANCE ============================== -->
 <div align="center">
