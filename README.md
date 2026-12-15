@@ -7,7 +7,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Build+with+curiosity.+Solve+with+purpose.;Backend+%7C+Laravel+%7C+Python+%7C+Kotlin;Explainable+AI+for+Healthcare;Learning+by+building+%F0%9F%9A%80" alt="Typing SVG"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <img src="https://img.shields.io/badge/📍_Chattogram-Bangladesh-0F2027?style=for-the-badge" alt="Location"/>
 <img src="https://img.shields.io/badge/🎓_PCIU-BSc_CSE-6C63FF?style=for-the-badge" alt="Education"/>
