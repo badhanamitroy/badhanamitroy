@@ -13,13 +13,13 @@
 <img src="https://img.shields.io/badge/🎓_PCIU-BSc_CSE-6C63FF?style=for-the-badge" alt="Education"/>
 <img src="https://img.shields.io/badge/Open_To-Work_%26_Research-2ea44f?style=for-the-badge" alt="Open to work"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://badhan-roy-amit-portfolio-xx92.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/badhan-roy-444a32250"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:badhanamitroy@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<br/><br/>
+<br/>
 
 <!-- NAV BAR -->
 <b>
