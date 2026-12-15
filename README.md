@@ -1,73 +1,91 @@
-<!-- ============================== HEADER ============================== -->
+<!-- ============================== HERO ============================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:6C63FF&height=220&section=header&text=Badhan%20Roy%20Amit&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=CSE%20Graduate%20%C2%B7%20Software%20Developer%20%C2%B7%20AI%2FML%20Research%20Enthusiast&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:6C63FF&height=260&section=header&text=Badhan%20Roy%20Amit&fontSize=58&fontColor=ffffff&fontAlignY=40&desc=Software%20Developer%20%C2%B7%20AI%2FML%20Researcher&descSize=20&descAlignY=62&animation=fadeIn" width="100%" alt="Badhan Roy Amit"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Build+with+curiosity.+Solve+with+purpose.;Backend+%7C+Laravel+%7C+Python+%7C+Kotlin;Explainable+AI+for+Healthcare;Learning+by+building+%F0%9F%9A%80" alt="Typing SVG"/>
 </a>
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/📍_Chattogram-Bangladesh-0F2027?style=for-the-badge" alt="Location"/>
+<img src="https://img.shields.io/badge/🎓_PCIU-BSc_CSE-6C63FF?style=for-the-badge" alt="Education"/>
+<img src="https://img.shields.io/badge/Open_To-Work_%26_Research-2ea44f?style=for-the-badge" alt="Open to work"/>
+
+<br/><br/>
+
+<a href="https://badhan-roy-amit-portfolio-xx92.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/badhan-roy-444a32250"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:badhanamitroy@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<!-- NAV BAR -->
+<b>
+<a href="#-about">About</a> &nbsp;·&nbsp;
+<a href="#-skills">Skills</a> &nbsp;·&nbsp;
+<a href="#-featured-research">Research</a> &nbsp;·&nbsp;
+<a href="#-projects">Projects</a> &nbsp;·&nbsp;
+<a href="#-education">Education</a> &nbsp;·&nbsp;
+<a href="#-contact">Contact</a>
+</b>
+
+</div>
+
 <br/>
 
-<p>
-  <img src="https://img.shields.io/badge/📍_Chattogram-Bangladesh-0F2027?style=flat-square" alt="Location"/>
-  <img src="https://img.shields.io/badge/🎓_PCIU-BSc_CSE-6C63FF?style=flat-square" alt="Education"/>
-  <img src="https://img.shields.io/badge/Open_To-Work_%26_Research-2ea44f?style=flat-square" alt="Open to"/>
-  <img src="https://komarev.com/ghpvc/?username=badhanamitroy&label=Profile+Views&color=6C63FF&style=flat-square" alt="Views"/>
-</p>
+<!-- ============================== AT A GLANCE ============================== -->
+<div align="center">
 
-<p>
-  <a href="mailto:badhanamitroy@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://linkedin.com/in/badhan-roy-444a32250">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/badhanamitroy">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+| 🎯 **91.54%** | 📊 **0.9002** | 🚀 **5** | 🎓 **3.37 / 4.00** |
+|:---:|:---:|:---:|:---:|
+| DocBot Accuracy | DocBot Macro F1 | Featured Projects | CGPA |
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About
 
-I'm a **Computer Science & Engineering graduate** from **Port City International University**, Bangladesh, building practical software that solves real-world problems.
+I'm a **Computer Science & Engineering graduate** from **Port City International University**, building practical software that solves real-world problems.
 
-My work centers on **backend development**, **database-driven web apps**, and **software engineering** — mainly with PHP, Laravel, MySQL, JavaScript and Python, plus Android development with Kotlin. On the research side, I've worked on **applied machine learning for healthcare**, focusing on explainability, uncertainty awareness, and accessible technology.
+My work centers on **backend development**, **database-driven web apps** and **software engineering**, mainly with PHP, Laravel, MySQL, JavaScript and Python, plus Android development with Kotlin. On the research side, I work on **applied machine learning for healthcare**, focusing on explainability, uncertainty awareness and accessible technology.
 
 > 💡 *Understand the problem → investigate the root cause → build a practical solution.*
 
 <table>
   <tr>
-    <td>🔭 <b>Building</b></td>
-    <td>Full-stack applications & Android projects</td>
+    <td width="50%" valign="top">
+      <h4>🔭 Building</h4>
+      Full-stack applications & Android projects
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌱 Exploring</h4>
+      Laravel architecture · Software testing · AI integration · Application security
+    </td>
   </tr>
   <tr>
-    <td>🌱 <b>Exploring</b></td>
-    <td>Laravel architecture · Software testing · AI integration · Application security</td>
-  </tr>
-  <tr>
-    <td>🧠 <b>Research Interest</b></td>
-    <td>Applied ML · Explainable AI · Software Engineering</td>
-  </tr>
-  <tr>
-    <td>🤝 <b>Open To</b></td>
-    <td>Software dev opportunities · Research collaborations · Open-source projects</td>
+    <td valign="top">
+      <h4>🧠 Research Interest</h4>
+      Applied ML · Explainable AI · Software Engineering
+    </td>
+    <td valign="top">
+      <h4>🤝 Open To</h4>
+      Software dev opportunities · Research collaborations · Open-source projects
+    </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Skills
 
 <div align="center">
 
 <table>
   <tr>
-    <td align="center" width="170"><b>💻 Languages</b></td>
+    <td align="center" width="150"><b>💻 Languages</b></td>
     <td>
       <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -78,7 +96,7 @@ My work centers on **backend development**, **database-driven web apps**, and **
     </td>
   </tr>
   <tr>
-    <td align="center"><b>🌐 Web &amp; Database</b></td>
+    <td align="center"><b>🌐 Web & Database</b></td>
     <td>
       <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
@@ -87,7 +105,7 @@ My work centers on **backend development**, **database-driven web apps**, and **
     </td>
   </tr>
   <tr>
-    <td align="center"><b>🧠 ML &amp; Data</b></td>
+    <td align="center"><b>🧠 ML & Data</b></td>
     <td>
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
       <img src="https://img.shields.io/badge/LightGBM-02A676?style=for-the-badge&logo=lightgbm&logoColor=white" alt="LightGBM"/>
@@ -113,18 +131,7 @@ My work centers on **backend development**, **database-driven web apps**, and **
       <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity"/>
       <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex"/>
       <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
-      <img src="https://img.shields.io/badge/Agentic_Workflows-6C63FF?style=flat-square" alt="Agentic Workflows"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>🔬 Interests</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Machine_Learning-6C63FF?style=flat-square" alt="Machine Learning"/>
-      <img src="https://img.shields.io/badge/Explainable_AI-6C63FF?style=flat-square" alt="Explainable AI"/>
-      <img src="https://img.shields.io/badge/Data_Analysis-6C63FF?style=flat-square" alt="Data Analysis"/>
-      <img src="https://img.shields.io/badge/Software_Testing-6C63FF?style=flat-square" alt="Software Testing"/>
-      <img src="https://img.shields.io/badge/Application_Security-6C63FF?style=flat-square" alt="Application Security"/>
-      <img src="https://img.shields.io/badge/System_Architecture-6C63FF?style=flat-square" alt="System Architecture"/>
+      <img src="https://img.shields.io/badge/Agentic_Workflows-6C63FF?style=for-the-badge" alt="Agentic Workflows"/>
     </td>
   </tr>
 </table>
@@ -133,79 +140,100 @@ My work centers on **backend development**, **database-driven web apps**, and **
 
 ---
 
-## 🚀 Selected Projects & Research
+## 🔬 Featured Research
 
----
+<div align="center">
 
-### 🩺 DocBot 2026 — Explainable & Uncertainty-Aware Medical Decision Support
+### 🩺 DocBot 2026
+**Explainable & Uncertainty-Aware Medical Decision Support**
 
-> Symptom-based disease prediction with transparent, calibrated, and cautious ML.
+*Symptom-based disease prediction with transparent, calibrated and cautious ML.*
+
+<img src="https://img.shields.io/badge/Accuracy-91.54%25-2ea44f?style=for-the-badge" alt="Accuracy"/>
+<img src="https://img.shields.io/badge/Macro_F1-0.9002-6C63FF?style=for-the-badge" alt="Macro F1"/>
+
+</div>
+
+<br/>
 
 | | |
 |---|---|
-| 🧩 **Model** | Soft-voting ensemble — Logistic Regression + SVC (RBF) + LightGBM |
+| 🧩 **Model** | Soft-voting ensemble: Logistic Regression + SVC (RBF) + LightGBM |
 | 🗂️ **Approach** | NLP symptom extraction + hierarchical classification over a clinical disease taxonomy |
 | 🔍 **Explainability** | SHAP-based explanations |
 | ⚖️ **Reliability** | Probability calibration + uncertainty-aware abstention |
 | 💊 **Knowledge Base** | Bangladesh-focused medicines (generics & local brands) with an editable management workflow |
-| 📈 **Results** | **91.54% Accuracy** · **0.9002 Macro F1** |
 
-`Python` `Scikit-learn` `LightGBM` `SHAP` `Machine Learning`
+<div align="center">
 
----
+`Python` · `Scikit-learn` · `LightGBM` · `SHAP` · `Machine Learning`
 
-### 🐾 PawHeaven — Pet Marketplace & Social Platform
-
-> A full-stack platform for pet commerce, adoption, and community.
-
-- 🏗️ Structured **Laravel** application
-- 🔐 Authentication, product management, order processing & fulfillment workflows
-- 👥 Role-based access control and secure multi-user operations
-
-`PHP` `Laravel` `MySQL` `JavaScript`
+</div>
 
 ---
 
-### 📚 Online Tuition Marketplace
+## 🚀 Projects
 
-> A platform connecting tutors and tuition seekers.
-
-- 👥 RBAC roles: Visitor, Tutor, Tuition-Seeker, Admin
-- 🧱 Role/permission model as the planning foundation
-
-`PHP` `MySQL` `RBAC`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐾 PawHeaven</h3>
+      <i>Pet marketplace & social platform for commerce, adoption and community.</i>
+      <br/><br/>
+      🏗️ Structured Laravel application<br/>
+      🔐 Authentication, product management, order processing & fulfillment<br/>
+      👥 Role-based access control, secure multi-user operations
+      <br/><br/>
+      <code>PHP</code> <code>Laravel</code> <code>MySQL</code> <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 Online Tuition Marketplace</h3>
+      <i>A platform connecting tutors and tuition seekers.</i>
+      <br/><br/>
+      👥 RBAC roles: Visitor, Tutor, Tuition-Seeker, Admin<br/>
+      🧱 Role/permission model as the planning foundation
+      <br/><br/>
+      <code>PHP</code> <code>MySQL</code> <code>RBAC</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕉️ SPS — Sanatan Philosophy & Scripture</h3>
+      <i>A bilingual (Bangla/English) content website.</i>
+      <br/><br/>
+      🗄️ PHP + MySQL backend<br/>
+      🛠️ Admin-controlled homepage content
+      <br/><br/>
+      <code>PHP</code> <code>MySQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 SAARTHI — Personal AI Assistant</h3>
+      <i>A privacy-conscious Android assistant concept with voice interaction.</i>
+      <br/><br/>
+      📱 Native Android with Kotlin<br/>
+      🌐 Exploring offline-first & hybrid AI integration<br/>
+      🔒 Local processing prioritized for sensitive data
+      <br/><br/>
+      <code>Kotlin</code> <code>Android SDK</code> <code>AI Integration</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🕉️ SPS — Sanatan Philosophy & Scripture
+## 🎓 Education
 
-> A bilingual (Bangla/English) content website.
-
-- 🗄️ PHP + MySQL backend
-- 🛠️ Admin-controlled homepage content
-
-`PHP` `MySQL`
-
----
-
-### 🤖 SAARTHI — Personal AI Assistant
-
-> A privacy-conscious Android assistant concept with voice interaction.
-
-- 📱 Native Android functionality with **Kotlin**
-- 🌐 Exploring offline-first & hybrid AI integration
-- 🔒 Local processing prioritized for sensitive personal data
-
-`Kotlin` `Android SDK` `AI Integration`
-
----
-
-## 📚 Education
-
-🎓 **BSc in Computer Science & Engineering** — *Port City International University (PCIU), Bangladesh*
-
-- 📊 CGPA: **3.37 / 4.00**
-- 🔬 Research: Explainable and Uncertainty-Aware Machine Learning for Healthcare
+<table>
+  <tr>
+    <td width="90" align="center"><h1>🎓</h1></td>
+    <td>
+      <b>BSc in Computer Science & Engineering</b><br/>
+      Port City International University (PCIU), Bangladesh<br/>
+      📊 CGPA: <b>3.37 / 4.00</b><br/>
+      🔬 Research: Explainable and Uncertainty-Aware Machine Learning for Healthcare
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -213,49 +241,26 @@ My work centers on **backend development**, **database-driven web apps**, and **
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=badhanamitroy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170" alt="GitHub Statistics"/>
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=badhanamitroy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Most Used Languages"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle" colspan="2">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=badhanamitroy&theme=tokyonight&hide_border=true" height="170" alt="GitHub Contribution Streak"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=badhanamitroy&theme=tokyonight" height="185" alt="Profile Details"/>
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=badhanamitroy&theme=tokyonight" height="185" alt="Repos per Language"/>
-    </td>
-  </tr>
-</table>
+<img src="https://github-readme-stats.vercel.app/api?username=badhanamitroy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170" alt="GitHub Statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=badhanamitroy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Most Used Languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=badhanamitroy&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I'd love to connect with developers, researchers, and tech enthusiasts to exchange ideas, collaborate, and explore new opportunities.
+## 🤝 Contact
 
 <div align="center">
 
-<a href="https://linkedin.com/in/badhan-roy-444a32250">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:badhanamitroy@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://badhan-roy-amit-portfolio-xx92.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
+I'd love to connect with developers, researchers and tech enthusiasts to exchange ideas, collaborate and explore new opportunities.
+
+<br/>
+
+<a href="https://badhan-roy-amit-portfolio-xx92.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/badhan-roy-444a32250"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:badhanamitroy@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
